@@ -4,8 +4,8 @@
   "type": "module",
   "main": "index.ts",
   "devDependencies": {
-    "@types/node": "^26.6.10",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "aws-cdk": "^2.1149.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
@@ -13,11 +13,11 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@pulumi/databricks": "^1.119.0",
-    "@pulumi/pulumi": "^3.277.0",
+    "@pulumi/pulumi": "^3.278.0",
     "@pulumi/std": "^2.3.3"
   }
 }
