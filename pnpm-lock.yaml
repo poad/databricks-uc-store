@@ -218,8 +218,8 @@ importers:
         specifier: ^1.97.0
         version: 1.97.0(oxlint-tsgolint@7.0.2009)
       oxlint-plugin-awscdk:
-        specifier: ^1.0.5
-        version: 1.0.5(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
+        specifier: ^1.0.6
+        version: 1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -239,8 +239,8 @@ importers:
         specifier: ^1.119.0
         version: 1.119.0(typescript@7.0.2)
       '@pulumi/pulumi':
-        specifier: ^3.279.0
-        version: 3.279.0(typescript@7.0.2)
+        specifier: ^3.280.0
+        version: 3.280.0(typescript@7.0.2)
       '@pulumi/std':
         specifier: ^2.3.3
         version: 2.3.3(typescript@7.0.2)
@@ -261,8 +261,8 @@ importers:
         specifier: ^1.97.0
         version: 1.97.0(oxlint-tsgolint@7.0.2009)
       oxlint-plugin-awscdk:
-        specifier: ^1.0.5
-        version: 1.0.5(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
+        specifier: ^1.0.6
+        version: 1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -981,8 +981,8 @@ packages:
   '@pulumi/databricks@1.119.0':
     resolution: {integrity: sha512-4w9WBtkL+ARHJNkzYBmkUxZCpltbR48y29gCPwvpFlCHdQIBZkB5/e0RCt5kM3Cx3GJn4Zppmsm48+kMiJhoIg==}
 
-  '@pulumi/pulumi@3.279.0':
-    resolution: {integrity: sha512-KcUrOZUKIniGJd9vnJThDXSGW24HRW2AexquhXeJLdRNz+GXwB0C/C1wtSVh2Xzjiway1DFgkpjmWrgTQUiozQ==}
+  '@pulumi/pulumi@3.280.0':
+    resolution: {integrity: sha512-pbY/etNqDail4iyjhPZKQ/M+VWtnmVEugPbHHgik48OPk0wBo1TDe2H7DilykYfKsMvCd2l02s29xWu7/Bnrcw==}
     engines: {node: '>=22'}
     peerDependencies:
       ts-node: '>= 7.0.1 < 12'
@@ -1727,8 +1727,8 @@ packages:
       vite-plus:
         optional: true
 
-  oxlint-plugin-awscdk@1.0.5:
-    resolution: {integrity: sha512-J/vKWQfAEZ8uPDAIXBAkPnu4B0Jy3/zgGNvkf7ZWulU93rJMJCj6iUHEX8kajlFWPVw3lUXY26YcQaoaxPBsbQ==}
+  oxlint-plugin-awscdk@1.0.6:
+    resolution: {integrity: sha512-NhEm1o5GVeblY/jba9qCpf5PA+eb1syduEjtyTSQ2Jlvady0LVEBRnyxG7qyIYcNLpJK+ZrLGe2fgfVrWOsECQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       oxlint: ^1.69.0
@@ -2444,13 +2444,13 @@ snapshots:
 
   '@pulumi/databricks@1.119.0(typescript@7.0.2)':
     dependencies:
-      '@pulumi/pulumi': 3.279.0(typescript@7.0.2)
+      '@pulumi/pulumi': 3.280.0(typescript@7.0.2)
     transitivePeerDependencies:
       - supports-color
       - ts-node
       - typescript
 
-  '@pulumi/pulumi@3.279.0(typescript@7.0.2)':
+  '@pulumi/pulumi@3.280.0(typescript@7.0.2)':
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@logdna/tail-file': 2.2.0
@@ -2483,7 +2483,7 @@ snapshots:
 
   '@pulumi/std@2.3.3(typescript@7.0.2)':
     dependencies:
-      '@pulumi/pulumi': 3.279.0(typescript@7.0.2)
+      '@pulumi/pulumi': 3.280.0(typescript@7.0.2)
     transitivePeerDependencies:
       - supports-color
       - ts-node
@@ -2926,7 +2926,7 @@ snapshots:
       '@oxfmt/binding-win32-ia32-msvc': 0.82.0
       '@oxfmt/binding-win32-x64-msvc': 0.82.0
 
-  oxlint-plugin-awscdk@1.0.5(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009)):
+  oxlint-plugin-awscdk@1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009)):
     dependencies:
       corsa-oxlint: 1.15.0(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       oxlint: 1.97.0(oxlint-tsgolint@7.0.2009)

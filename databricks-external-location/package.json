@@ -9,7 +9,7 @@
     "aws-cdk": "^2.1149.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "oxlint-plugin-awscdk": "^1.0.5",
+    "oxlint-plugin-awscdk": "^1.0.6",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.4.2",
@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@pulumi/databricks": "^1.119.0",
-    "@pulumi/pulumi": "^3.279.0",
+    "@pulumi/pulumi": "^3.280.0",
     "@pulumi/std": "^2.3.3"
   }
 }
