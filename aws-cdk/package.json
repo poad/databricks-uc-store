@@ -14,9 +14,9 @@
     "lint-fix": "oxlint --fix"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
-    "aws-cdk": "^2.1149.0",
+    "aws-cdk": "^2.1150.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-plugin-awscdk": "^1.0.6",
