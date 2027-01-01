@@ -16,7 +16,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@pulumi/databricks": "^1.119.0",
+    "@pulumi/databricks": "^1.120.0",
     "@pulumi/pulumi": "^3.283.0",
     "@pulumi/std": "^2.3.3"
   }
